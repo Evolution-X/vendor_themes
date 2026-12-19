@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "charginganimations": [
+    {
+      "id": "moto",
+      "name": "Moto",
+      "package": "com.android.systemui.charging_animation.moto",
+      "versionCode": 36,
+      "file": "MotoChargingAnimationOverlay.apk",
+      "size": 3496250,
+      "sha256": "58fc6bcb0e1dc355bf06c292ce08b323ef08563ac1cc26cd62d8fc226798327d"
+    },
+    {
+      "id": "nothing",
+      "name": "Nothing OS",
+      "package": "com.android.systemui.charging_animation.nothing",
+      "versionCode": 36,
+      "file": "NothingChargingAnimationOverlay.apk",
+      "size": 954385,
+      "sha256": "de639de543de96af3387eb2370b35ba5defa45b7685093455741ec730e30ec09"
+    }
+  ]
+}

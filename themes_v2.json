@@ -2238,7 +2238,7 @@
           "targets": [
             "android.theme.customization.charging_animation"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/NothingChargingAnimationOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/charginganimations/NothingChargingAnimationOverlay.apk",
           "fileSize": 8542,
           "enabled": true
         }
@@ -2267,7 +2267,7 @@
           "targets": [
             "android.theme.customization.charging_animation"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/MotoChargingAnimationOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/charginganimations/MotoChargingAnimationOverlay.apk",
           "fileSize": 4840138,
           "enabled": true
         }
