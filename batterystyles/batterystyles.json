@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "batterystyles": [
+    {
+      "id": "batteryinverter",
+      "name": "Battery Inverter",
+      "package": "com.android.systemui.battery.batteryinverter",
+      "versionCode": 36,
+      "file": "BatteryStyleBatteryInverterOverlay.apk",
+      "size": 29022,
+      "sha256": "00812b0332794df5c505a3e63ff2e28e61151de725abef2b325c1e6b710398b8"
+    },
+    {
+      "id": "faintui",
+      "name": "FaintUI",
+      "package": "com.android.systemui.battery.faintui",
+      "versionCode": 36,
+      "file": "BatteryStyleFaintUIOverlay.apk",
+      "size": 12638,
+      "sha256": "61b0be41fa806f015fd4154f0e2cd11284461f828ef9ee6c45f00a867f0291db"
+    },
+    {
+      "id": "heart",
+      "name": "Heart",
+      "package": "com.android.systemui.battery.heart",
+      "versionCode": 36,
+      "file": "BatteryStyleHeartOverlay.apk",
+      "size": 12638,
+      "sha256": "7381cfd848717a78a0e0fcfcd4cab8e40c55903219510b6e1c950ed902d53b46"
+    },
+    {
+      "id": "ios15",
+      "name": "iOS 15",
+      "package": "com.android.systemui.battery.ios15",
+      "versionCode": 36,
+      "file": "BatteryStyleiOS15Overlay.apk",
+      "size": 12638,
+      "sha256": "26d8b4ef4bd0bca399a7633cac93bc8aea82c60e3ce2a77d5b1b0d182b2330e8"
+    },
+    {
+      "id": "ios16",
+      "name": "iOS 16",
+      "package": "com.android.systemui.battery.ios16",
+      "versionCode": 36,
+      "file": "BatteryStyleiOS16Overlay.apk",
+      "size": 12638,
+      "sha256": "aab6adc063a9381bd36bc0437220b63ee73d845f5decf51e573e839e1c677747"
+    },
+    {
+      "id": "oneui7",
+      "name": "One UI 7",
+      "package": "com.android.systemui.battery.oneui7",
+      "versionCode": 36,
+      "file": "BatteryStyleOneUI7Overlay.apk",
+      "size": 12638,
+      "sha256": "552ac716d2bd454b19b48734e77e50370bdf1f1dec441a4ad617095aa6a70af7"
+    },
+    {
+      "id": "origami",
+      "name": "Origami",
+      "package": "com.android.systemui.battery.origami",
+      "versionCode": 36,
+      "file": "BatteryStyleOrigamiOverlay.apk",
+      "size": 12638,
+      "sha256": "619b9bd991613cf94ee0d08f8ce5a1aefb6414aec77647d82ba9a4ee1c402c85"
+    },
+    {
+      "id": "smiley",
+      "name": "Smiley",
+      "package": "com.android.systemui.battery.smiley",
+      "versionCode": 36,
+      "file": "BatteryStyleSmileyOverlay.apk",
+      "size": 12638,
+      "sha256": "05e092ca2958b903a02181b182c5170f81ca0e71feda5045bc235a8c25e1db8f"
+    }
+  ]
+}

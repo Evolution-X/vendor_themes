@@ -2295,7 +2295,7 @@
           "targets": [
             "android.theme.customization.battery_style"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/BatteryStyleBatteryInverterOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/batterystyles/BatteryStyleBatteryInverterOverlay.apk",
           "fileSize": 29022,
           "enabled": true
         }
@@ -2323,7 +2323,7 @@
           "targets": [
             "android.theme.customization.battery_style"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/BatteryStyleFaintUIOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/batterystyles/BatteryStyleFaintUIOverlay.apk",
           "fileSize": 12638,
           "enabled": true
         }
@@ -2351,7 +2351,7 @@
           "targets": [
             "android.theme.customization.battery_style"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/BatteryStyleHeartOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/batterystyles/BatteryStyleHeartOverlay.apk",
           "fileSize": 12638,
           "enabled": true
         }
@@ -2380,7 +2380,7 @@
           "targets": [
             "android.theme.customization.battery_style"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/BatteryStyleiOS15Overlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/batterystyles/BatteryStyleiOS15Overlay.apk",
           "fileSize": 12638,
           "enabled": true
         }
@@ -2410,7 +2410,7 @@
           "targets": [
             "android.theme.customization.battery_style"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/BatteryStyleiOS16Overlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/batterystyles/BatteryStyleiOS16Overlay.apk",
           "fileSize": 12638,
           "enabled": true
         }
@@ -2440,7 +2440,7 @@
           "targets": [
             "android.theme.customization.battery_style"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/BatteryStyleOneUI7Overlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/batterystyles/BatteryStyleOneUI7Overlay.apk",
           "fileSize": 12638,
           "enabled": true
         }
@@ -2469,7 +2469,7 @@
           "targets": [
             "android.theme.customization.battery_style"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/BatteryStyleOrigamiOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/batterystyles/BatteryStyleOrigamiOverlay.apk",
           "fileSize": 12638,
           "enabled": true
         }
@@ -2498,7 +2498,7 @@
           "targets": [
             "android.theme.customization.battery_style"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/BatteryStyleSmileyOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/batterystyles/BatteryStyleSmileyOverlay.apk",
           "fileSize": 12638,
           "enabled": true
         }
