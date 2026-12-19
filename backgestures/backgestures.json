@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "backgestures": [
+    {
+      "id": "dottrail",
+      "name": "Dot Trail",
+      "package": "com.android.systemui.back_gesture.dot_trail",
+      "versionCode": 1,
+      "file": "BackGestureDotTrailOverlay.apk",
+      "size": 12638,
+      "sha256": "0be8ba1380669e38fcb84a55ad999b472bd3364c864e8697cd23f7c7f77095cf"
+    }
+  ]
+}

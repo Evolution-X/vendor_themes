@@ -2209,7 +2209,7 @@
           "targets": [
             "android.theme.customization.back_gesture"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/BackGestureDotTrailOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/backgestures/BackGestureDotTrailOverlay.apk",
           "fileSize": 12638,
           "enabled": true
         }
