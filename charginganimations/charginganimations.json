@@ -2,6 +2,15 @@
   "version": 1,
   "charginganimations": [
     {
+      "id": "ember",
+      "name": "Ember",
+      "package": "com.android.systemui.charging_animation.ember",
+      "versionCode": 4,
+      "file": "EmberChargingAnimationOverlay.apk",
+      "size": 8733032,
+      "sha256": "7a08e1681a86bce5c701347da2f2a05a9907463b84c79487e1004cf83b9741b1"
+    },
+    {
       "id": "moto",
       "name": "Moto",
       "package": "com.android.systemui.charging_animation.moto",

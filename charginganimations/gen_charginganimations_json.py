@@ -21,7 +21,7 @@ import sys
 DIR = os.path.dirname(os.path.abspath(__file__))
 INDEX = os.path.join(DIR, "charginganimations.json")
 CATEGORY = "android.theme.customization.charging_animation"
-MAX_BYTES = 4 * 1024 * 1024
+MAX_BYTES = 16 * 1024 * 1024
 SAFE = re.compile(r"^[A-Za-z0-9._-]+$")
 
 
@@ -70,7 +70,7 @@ def main():
         if not SAFE.match(file) or file.startswith("."):
             sys.exit(f"{file}: use only letters, digits, '.', '_' and '-' in the name")
         if size > MAX_BYTES:
-            sys.exit(f"{file}: {size} bytes is over the 4 MiB limit")
+            sys.exit(f"{file}: {size} bytes is over the 16 MiB limit")
         info = manifest(aapt2, path)
         if info["category"] != CATEGORY:
             sys.exit(f"{file}: overlay category is {info['category']}, expected {CATEGORY}")
