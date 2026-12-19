@@ -105,7 +105,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/AquariumSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/signalicons/AquariumSignalOverlay.apk",
           "fileSize": 30001,
           "enabled": true
         }
@@ -133,7 +133,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/AuroraSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/signalicons/AuroraSignalOverlay.apk",
           "fileSize": 35308,
           "enabled": true
         }
@@ -161,7 +161,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/BarsSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/signalicons/BarsSignalOverlay.apk",
           "fileSize": 21809,
           "enabled": true
         }
@@ -189,7 +189,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/ButterflySignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/signalicons/ButterflySignalOverlay.apk",
           "fileSize": 21809,
           "enabled": true
         }
@@ -217,7 +217,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/CircleSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/signalicons/CircleSignalOverlay.apk",
           "fileSize": 17713,
           "enabled": true
         }
@@ -245,7 +245,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/DaunSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/signalicons/DaunSignalOverlay.apk",
           "fileSize": 30001,
           "enabled": true
         }
@@ -273,7 +273,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/DecSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/signalicons/DecSignalOverlay.apk",
           "fileSize": 46385,
           "enabled": true
         }
@@ -301,7 +301,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/DeepSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/signalicons/DeepSignalOverlay.apk",
           "fileSize": 30001,
           "enabled": true
         }
@@ -329,7 +329,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/DoraSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/signalicons/DoraSignalOverlay.apk",
           "fileSize": 42289,
           "enabled": true
         }
@@ -357,7 +357,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/EqualSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/signalicons/EqualSignalOverlay.apk",
           "fileSize": 34097,
           "enabled": true
         }
@@ -385,7 +385,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/FaintUISignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/signalicons/FaintUISignalOverlay.apk",
           "fileSize": 39404,
           "enabled": true
         }
@@ -413,7 +413,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/FanSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/signalicons/FanSignalOverlay.apk",
           "fileSize": 25905,
           "enabled": true
         }
@@ -441,7 +441,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/ForlornSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/signalicons/ForlornSignalOverlay.apk",
           "fileSize": 31212,
           "enabled": true
         }
@@ -469,7 +469,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/GradiconSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/signalicons/GradiconSignalOverlay.apk",
           "fileSize": 115666,
           "enabled": true
         }
@@ -497,7 +497,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/HuaweiSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/signalicons/HuaweiSignalOverlay.apk",
           "fileSize": 25905,
           "enabled": true
         }
@@ -525,7 +525,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/InsideSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/signalicons/InsideSignalOverlay.apk",
           "fileSize": 17713,
           "enabled": true
         }
@@ -553,7 +553,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/IosSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/signalicons/IosSignalOverlay.apk",
           "fileSize": 17713,
           "enabled": true
         }
@@ -581,7 +581,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/MiniSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/signalicons/MiniSignalOverlay.apk",
           "fileSize": 17713,
           "enabled": true
         }
@@ -609,7 +609,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/NothingDotSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/signalicons/NothingDotSignalOverlay.apk",
           "fileSize": 103810,
           "enabled": true
         }
@@ -637,7 +637,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/OdinSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/signalicons/OdinSignalOverlay.apk",
           "fileSize": 17713,
           "enabled": true
         }
@@ -665,7 +665,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/PillsSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/signalicons/PillsSignalOverlay.apk",
           "fileSize": 21809,
           "enabled": true
         }
@@ -693,7 +693,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/PlumpySignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/signalicons/PlumpySignalOverlay.apk",
           "fileSize": 35308,
           "enabled": true
         }
@@ -721,7 +721,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/RelSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/signalicons/RelSignalOverlay.apk",
           "fileSize": 30001,
           "enabled": true
         }
@@ -749,7 +749,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/RomanSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/signalicons/RomanSignalOverlay.apk",
           "fileSize": 17713,
           "enabled": true
         }
@@ -777,7 +777,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/RoundSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/signalicons/RoundSignalOverlay.apk",
           "fileSize": 17713,
           "enabled": true
         }
@@ -805,7 +805,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/ScrollSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/signalicons/ScrollSignalOverlay.apk",
           "fileSize": 25905,
           "enabled": true
         }
@@ -833,7 +833,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/SeaSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/signalicons/SeaSignalOverlay.apk",
           "fileSize": 30001,
           "enabled": true
         }
@@ -861,7 +861,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/SneakySignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/signalicons/SneakySignalOverlay.apk",
           "fileSize": 21809,
           "enabled": true
         }
@@ -889,7 +889,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/StackSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/signalicons/StackSignalOverlay.apk",
           "fileSize": 50481,
           "enabled": true
         }
@@ -917,7 +917,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/StrokeSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/signalicons/StrokeSignalOverlay.apk",
           "fileSize": 17713,
           "enabled": true
         }
@@ -945,7 +945,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/WannuiSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/signalicons/WannuiSignalOverlay.apk",
           "fileSize": 25905,
           "enabled": true
         }
@@ -973,7 +973,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/WavySignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/signalicons/WavySignalOverlay.apk",
           "fileSize": 21809,
           "enabled": true
         }
@@ -1001,7 +1001,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/WindowsSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/signalicons/WindowsSignalOverlay.apk",
           "fileSize": 34097,
           "enabled": true
         }
@@ -1029,7 +1029,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/WingSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/signalicons/WingSignalOverlay.apk",
           "fileSize": 144689,
           "enabled": true
         }
@@ -1057,7 +1057,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/XperiaSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/signalicons/XperiaSignalOverlay.apk",
           "fileSize": 17713,
           "enabled": true
         }
@@ -1085,7 +1085,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/apks/ZigZagSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/signalicons/ZigZagSignalOverlay.apk",
           "fileSize": 17713,
           "enabled": true
         }
