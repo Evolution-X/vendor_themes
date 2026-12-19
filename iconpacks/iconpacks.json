@@ -1,0 +1,413 @@
+{
+  "version": 1,
+  "iconpacks": [
+    {
+      "id": "acherus",
+      "name": "Acherus",
+      "overlays": [
+        {
+          "package": "com.android.theme.icon_pack.acherus.android",
+          "category": "android.theme.customization.icon_pack.android",
+          "target": "android",
+          "versionCode": 1,
+          "file": "IconPackAcherusAndroidOverlay.apk",
+          "size": 40280,
+          "sha256": "b8379d94fd00bffd8e9d559463b4ce9a0851a8665bdcfeb21cb932b1ba723ffb"
+        },
+        {
+          "package": "com.android.theme.icon_pack.acherus.systemui",
+          "category": "android.theme.customization.icon_pack.systemui",
+          "target": "com.android.systemui",
+          "versionCode": 1,
+          "file": "IconPackAcherusSystemUIOverlay.apk",
+          "size": 125706,
+          "sha256": "598f7e8c475dca8e0d436e7076d86655761971f9e37609f6e28ee690be878457"
+        }
+      ]
+    },
+    {
+      "id": "aurora",
+      "name": "Aurora",
+      "overlays": [
+        {
+          "package": "com.android.theme.icon_pack.aurora.android",
+          "category": "android.theme.customization.icon_pack.android",
+          "target": "android",
+          "versionCode": 1,
+          "file": "IconPackAuroraAndroidOverlay.apk",
+          "size": 135155,
+          "sha256": "4d9b53fb90a17cea325fbc8be5a5e43414aec2745aef7c33bf1f02879c7b8358"
+        },
+        {
+          "package": "com.android.theme.icon_pack.aurora.systemui",
+          "category": "android.theme.customization.icon_pack.systemui",
+          "target": "com.android.systemui",
+          "versionCode": 1,
+          "file": "IconPackAuroraSystemUIOverlay.apk",
+          "size": 397282,
+          "sha256": "59df3e75ada72c1621bfd37d13265e416446fe02456e005339ea149da2e9792a"
+        }
+      ]
+    },
+    {
+      "id": "circular",
+      "name": "Circular",
+      "overlays": [
+        {
+          "package": "com.android.theme.icon_pack.circular.android",
+          "category": "android.theme.customization.icon_pack.android",
+          "target": "android",
+          "versionCode": 1,
+          "file": "IconPackCircularAndroidOverlay.apk",
+          "size": 76071,
+          "sha256": "80d347aeeaf4d8b163869c1082b74e63cb9aa5f3bfa9fcbafaf4b864b9a83780"
+        },
+        {
+          "package": "com.android.theme.icon_pack.circular.systemui",
+          "category": "android.theme.customization.icon_pack.systemui",
+          "target": "com.android.systemui",
+          "versionCode": 1,
+          "file": "IconPackCircularSystemUIOverlay.apk",
+          "size": 62101,
+          "sha256": "b0dfb936a2d581b636a550ffa84f6c99a2630dc572832bb117ce9dd83eedb1c9"
+        }
+      ]
+    },
+    {
+      "id": "faintui",
+      "name": "FaintUI",
+      "overlays": [
+        {
+          "package": "com.android.theme.icon_pack.faintui.android",
+          "category": "android.theme.customization.icon_pack.android",
+          "target": "android",
+          "versionCode": 1,
+          "file": "IconPackFaintUIAndroidOverlay.apk",
+          "size": 117762,
+          "sha256": "2e220675080f1f4d077c61e2e50e22026a9d2fe092abb6be8c02e73537d99618"
+        },
+        {
+          "package": "com.android.theme.icon_pack.faintui.systemui",
+          "category": "android.theme.customization.icon_pack.systemui",
+          "target": "com.android.systemui",
+          "versionCode": 1,
+          "file": "IconPackFaintUISystemUIOverlay.apk",
+          "size": 289695,
+          "sha256": "de887bf36904219164867bb18bd8bde4c17112681c7b1caae469651a3af292d2"
+        }
+      ]
+    },
+    {
+      "id": "filled",
+      "name": "Filled",
+      "overlays": [
+        {
+          "package": "com.android.theme.icon_pack.filled.android",
+          "category": "android.theme.customization.icon_pack.android",
+          "target": "android",
+          "versionCode": 1,
+          "file": "IconPackFilledAndroidOverlay.apk",
+          "size": 63308,
+          "sha256": "5844f59112661ec26906b07a6e708da124864f95d22a712c1d0f3fee02b2d3e5"
+        },
+        {
+          "package": "com.android.theme.icon_pack.filled.systemui",
+          "category": "android.theme.customization.icon_pack.systemui",
+          "target": "com.android.systemui",
+          "versionCode": 1,
+          "file": "IconPackFilledSystemUIOverlay.apk",
+          "size": 53909,
+          "sha256": "cf4e6420fbe6af37e92223c5b673de189a9c242d1ae2326f28860ecf197bf2ad"
+        }
+      ]
+    },
+    {
+      "id": "gradicon",
+      "name": "Gradicon",
+      "overlays": [
+        {
+          "package": "com.android.theme.icon_pack.gradicon.android",
+          "category": "android.theme.customization.icon_pack.android",
+          "target": "android",
+          "versionCode": 1,
+          "file": "IconPackGradiconAndroidOverlay.apk",
+          "size": 385591,
+          "sha256": "727f90fedd9e707ca624ba5f4f4cf64cf6ad9cf4ee2ca75dcdf4cbe03fd45a9e"
+        },
+        {
+          "package": "com.android.theme.icon_pack.gradicon.systemui",
+          "category": "android.theme.customization.icon_pack.systemui",
+          "target": "com.android.systemui",
+          "versionCode": 1,
+          "file": "IconPackGradiconSystemUIOverlay.apk",
+          "size": 1146188,
+          "sha256": "fc715704a431e5dd77cd8e14bbce57e8ad93f9c853533442fae462d26d35866e"
+        }
+      ]
+    },
+    {
+      "id": "kai",
+      "name": "Kai",
+      "overlays": [
+        {
+          "package": "com.android.theme.icon_pack.kai.android",
+          "category": "android.theme.customization.icon_pack.android",
+          "target": "android",
+          "versionCode": 1,
+          "file": "IconPackKaiAndroidOverlay.apk",
+          "size": 92418,
+          "sha256": "6c164b17b628a08b661829d09758fae2c84e936ed44644e2ff24d4c746900bc2"
+        },
+        {
+          "package": "com.android.theme.icon_pack.kai.systemui",
+          "category": "android.theme.customization.icon_pack.systemui",
+          "target": "com.android.systemui",
+          "versionCode": 1,
+          "file": "IconPackKaiSystemUIOverlay.apk",
+          "size": 115475,
+          "sha256": "3ceb911863ea92dbc5d328b6325fafd4e8e152911511fd9a600cb866c3d5d1bf"
+        }
+      ]
+    },
+    {
+      "id": "lorn",
+      "name": "Lorn",
+      "overlays": [
+        {
+          "package": "com.android.theme.icon_pack.lorn.android",
+          "category": "android.theme.customization.icon_pack.android",
+          "target": "android",
+          "versionCode": 1,
+          "file": "IconPackLornAndroidOverlay.apk",
+          "size": 131057,
+          "sha256": "fd5d867ee7100b48e7f9a6e5c3ba3c2b7fdc0a0a814c8c2712181293175adb78"
+        },
+        {
+          "package": "com.android.theme.icon_pack.lorn.systemui",
+          "category": "android.theme.customization.icon_pack.systemui",
+          "target": "com.android.systemui",
+          "versionCode": 1,
+          "file": "IconPackLornSystemUIOverlay.apk",
+          "size": 375873,
+          "sha256": "eac73703fa285fcde75f5c7f7145d469267ae0e15032c94f2f869fcd75093040"
+        }
+      ]
+    },
+    {
+      "id": "nostalgic",
+      "name": "Nostalgic",
+      "overlays": [
+        {
+          "package": "com.android.theme.icon_pack.nostalgic.android",
+          "category": "android.theme.customization.icon_pack.android",
+          "target": "android",
+          "versionCode": 1,
+          "file": "IconPackNostalgicAndroidOverlay.apk",
+          "size": 49639,
+          "sha256": "b76773abb190a027c1d91f05f7a9a9925398ea0fd6830b9b2f12988322d52bca"
+        },
+        {
+          "package": "com.android.theme.icon_pack.nostalgic.systemui",
+          "category": "android.theme.customization.icon_pack.systemui",
+          "target": "com.android.systemui",
+          "versionCode": 1,
+          "file": "IconPackNostalgicSystemUIOverlay.apk",
+          "size": 58730,
+          "sha256": "c1e4f037445be9a623a21670cbbd4343b1640e6ff2543c9d0a03a6bc5177883f"
+        }
+      ]
+    },
+    {
+      "id": "oos",
+      "name": "OOS",
+      "overlays": [
+        {
+          "package": "com.android.theme.icon_pack.oos.android",
+          "category": "android.theme.customization.icon_pack.android",
+          "target": "android",
+          "versionCode": 1,
+          "file": "IconPackOOSAndroidOverlay.apk",
+          "size": 84579,
+          "sha256": "8e0e8555ae1a58778859ad19efa92e6e9114b523945854dd86cf581cd524d3e3"
+        },
+        {
+          "package": "com.android.theme.icon_pack.oos.systemui",
+          "category": "android.theme.customization.icon_pack.systemui",
+          "target": "com.android.systemui",
+          "versionCode": 1,
+          "file": "IconPackOOSSystemUIOverlay.apk",
+          "size": 221005,
+          "sha256": "a406a00e170d0e7b97e8bd9a906a34f66e9e1c96fe8de6a05ff61e5dd03d6bb4"
+        }
+      ]
+    },
+    {
+      "id": "outline",
+      "name": "Outline",
+      "overlays": [
+        {
+          "package": "com.android.theme.icon_pack.outline.android",
+          "category": "android.theme.customization.icon_pack.android",
+          "target": "android",
+          "versionCode": 1,
+          "file": "IconPackOutlineAndroidOverlay.apk",
+          "size": 152684,
+          "sha256": "a5efbf84f69a935199177783462eb8b0bc9a23661438ffb874d6ff35dd659b11"
+        },
+        {
+          "package": "com.android.theme.icon_pack.outline.systemui",
+          "category": "android.theme.customization.icon_pack.systemui",
+          "target": "com.android.systemui",
+          "versionCode": 1,
+          "file": "IconPackOutlineSystemUIOverlay.apk",
+          "size": 254377,
+          "sha256": "b86f54a8cdd5cbc9ac9fd610ad611ec5eb3348b723321f8b63b3aa2e08a01e06"
+        }
+      ]
+    },
+    {
+      "id": "plumpy",
+      "name": "Plumpy",
+      "overlays": [
+        {
+          "package": "com.android.theme.icon_pack.plumpy.android",
+          "category": "android.theme.customization.icon_pack.android",
+          "target": "android",
+          "versionCode": 1,
+          "file": "IconPackPlumpyAndroidOverlay.apk",
+          "size": 130455,
+          "sha256": "0c1c328aa94480cfa5e3ab36eacbbc738d055c00a8311163c4274723354df8cf"
+        },
+        {
+          "package": "com.android.theme.icon_pack.plumpy.systemui",
+          "category": "android.theme.customization.icon_pack.systemui",
+          "target": "com.android.systemui",
+          "versionCode": 1,
+          "file": "IconPackPlumpySystemUIOverlay.apk",
+          "size": 434144,
+          "sha256": "8d215bf7f3484a9d6c10d506ecb29df8a526e28af888bcf43cbdca7508724fb8"
+        }
+      ]
+    },
+    {
+      "id": "pui",
+      "name": "PUI",
+      "overlays": [
+        {
+          "package": "com.android.theme.icon_pack.pui.android",
+          "category": "android.theme.customization.icon_pack.android",
+          "target": "android",
+          "versionCode": 1,
+          "file": "IconPackPUIAndroidOverlay.apk",
+          "size": 183101,
+          "sha256": "ce7ec5df784c4504b9868bbc76e23388944b24db245560b649c7367698bfdf05"
+        },
+        {
+          "package": "com.android.theme.icon_pack.pui.systemui",
+          "category": "android.theme.customization.icon_pack.systemui",
+          "target": "com.android.systemui",
+          "versionCode": 1,
+          "file": "IconPackPUISystemUIOverlay.apk",
+          "size": 385351,
+          "sha256": "7ebf32f6e61b8656d735502a06fa96d046269aeb49d2c24413eea45a94e0d073"
+        }
+      ]
+    },
+    {
+      "id": "rounded",
+      "name": "Rounded",
+      "overlays": [
+        {
+          "package": "com.android.theme.icon_pack.rounded.android",
+          "category": "android.theme.customization.icon_pack.android",
+          "target": "android",
+          "versionCode": 1,
+          "file": "IconPackRoundedAndroidOverlay.apk",
+          "size": 67404,
+          "sha256": "595bf87d0da15a86e543d19d24054a0d0f33fba300d9800e52ba480e545a0f51"
+        },
+        {
+          "package": "com.android.theme.icon_pack.rounded.systemui",
+          "category": "android.theme.customization.icon_pack.systemui",
+          "target": "com.android.systemui",
+          "versionCode": 1,
+          "file": "IconPackRoundedSystemUIOverlay.apk",
+          "size": 62101,
+          "sha256": "85e150b8ea87420149f471fa8e8ac7f55066604a665005ab2cce6ec81e860d35"
+        }
+      ]
+    },
+    {
+      "id": "sam",
+      "name": "Sam",
+      "overlays": [
+        {
+          "package": "com.android.theme.icon_pack.sam.android",
+          "category": "android.theme.customization.icon_pack.android",
+          "target": "android",
+          "versionCode": 1,
+          "file": "IconPackSamAndroidOverlay.apk",
+          "size": 83692,
+          "sha256": "e7d71324ad3333b58e73fca016be695fdbbf3af0592c2ffecd4092366786c615"
+        },
+        {
+          "package": "com.android.theme.icon_pack.sam.systemui",
+          "category": "android.theme.customization.icon_pack.systemui",
+          "target": "com.android.systemui",
+          "versionCode": 1,
+          "file": "IconPackSamSystemUIOverlay.apk",
+          "size": 101387,
+          "sha256": "49bdc47ace7fd3289528e0a09ee9cc9109a2ff8093f3d025308facf41f27ba4a"
+        }
+      ]
+    },
+    {
+      "id": "victor",
+      "name": "Victor",
+      "overlays": [
+        {
+          "package": "com.android.theme.icon_pack.victor.android",
+          "category": "android.theme.customization.icon_pack.android",
+          "target": "android",
+          "versionCode": 1,
+          "file": "IconPackVictorAndroidOverlay.apk",
+          "size": 83894,
+          "sha256": "b624d885f68ec562d944e540eaafa4c85ccf38b2e92d1586cdcc42700010a700"
+        },
+        {
+          "package": "com.android.theme.icon_pack.victor.systemui",
+          "category": "android.theme.customization.icon_pack.systemui",
+          "target": "com.android.systemui",
+          "versionCode": 1,
+          "file": "IconPackVictorSystemUIOverlay.apk",
+          "size": 111687,
+          "sha256": "67bce18ce2570a04e73776714413da56471c24ba95bfca2c3711cb884165ea4f"
+        }
+      ]
+    },
+    {
+      "id": "xperia",
+      "name": "Xperia",
+      "overlays": [
+        {
+          "package": "com.android.theme.icon_pack.xperia.android",
+          "category": "android.theme.customization.icon_pack.android",
+          "target": "android",
+          "versionCode": 1,
+          "file": "IconPackXperiaAndroidOverlay.apk",
+          "size": 76316,
+          "sha256": "7d29c3a110a46e1495369aa5fb32e20beebbfdab8725dbe3153659b356aad40f"
+        },
+        {
+          "package": "com.android.theme.icon_pack.xperia.systemui",
+          "category": "android.theme.customization.icon_pack.systemui",
+          "target": "com.android.systemui",
+          "versionCode": 1,
+          "file": "IconPackXperiaSystemUIOverlay.apk",
+          "size": 57943,
+          "sha256": "1748ee969f4bf8a4d8871d9f64a932fd18ca38cbf00a0d8669be735cb93c27ce"
+        }
+      ]
+    }
+  ]
+}
