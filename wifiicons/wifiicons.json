@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "wifiicons": [
+    {
+      "id": "aurora",
+      "name": "Aurora",
+      "package": "com.custom.overlay.systemui.wifiAurora",
+      "versionCode": 1,
+      "file": "AuroraWiFiOverlay.apk",
+      "size": 13033,
+      "sha256": "0ab56f41dca6f194715e93e533abb1b2e49d82e4207f11be6136d097b81a7fa6"
+    },
+    {
+      "id": "bars",
+      "name": "Bars",
+      "package": "com.android.systemui.wifibar_h",
+      "versionCode": 1,
+      "file": "BarsWiFiOverlay.apk",
+      "size": 13033,
+      "sha256": "26992e523803ad0374cfedba159d5d13a08897b604a70573b2d9bbdee57e85f5"
+    },
+    {
+      "id": "dora",
+      "name": "Dora",
+      "package": "com.android.systemui.wifibar_j",
+      "versionCode": 1,
+      "file": "DoraWiFiOverlay.apk",
+      "size": 25418,
+      "sha256": "56e64dba74bca56d6f77b5ee2221270a6da374a1b1a949fa53e793092b8825df"
+    },
+    {
+      "id": "faintui",
+      "name": "FaintUI",
+      "package": "com.custom.overlay.systemui.wifiFaintUI",
+      "versionCode": 1,
+      "file": "FaintUIWiFiOverlay.apk",
+      "size": 17332,
+      "sha256": "b5abbff20ec1a5df1654763a50442789a199752a88e363256a21cccfae7cdee1"
+    },
+    {
+      "id": "forlorn",
+      "name": "Forlorn",
+      "package": "com.custom.overlay.systemui.wifiForlorn",
+      "versionCode": 1,
+      "file": "ForlornWiFiOverlay.apk",
+      "size": 17332,
+      "sha256": "272c0ac9a98799e7c2333d67b449e094cd67ec4a9e46abf8e5acc0f8a127eb21"
+    },
+    {
+      "id": "gradicon",
+      "name": "Gradicon",
+      "package": "com.android.systemui.wifiGradicon",
+      "versionCode": 1,
+      "file": "GradiconWiFiOverlay.apk",
+      "size": 45664,
+      "sha256": "cd81f050ec590cb2bdac5b6229bd7d8a91d9a5e455d565ba93c4f070c64a48a6"
+    },
+    {
+      "id": "inside",
+      "name": "Inside",
+      "package": "com.android.systemui.wifibar_g",
+      "versionCode": 1,
+      "file": "InsideWiFiOverlay.apk",
+      "size": 13033,
+      "sha256": "e068b9ed9235f195e1c407bef71d7b314b2e994387c1fb2363e8c6d9ec9babc7"
+    },
+    {
+      "id": "nothingdot",
+      "name": "NothingDot",
+      "package": "com.android.systemui.wifiNothingDot",
+      "versionCode": 1,
+      "file": "NothingDotWiFiOverlay.apk",
+      "size": 13033,
+      "sha256": "0b23a7c7c02053e04e5b4f5188b79cecf6803658300a2ca97dae6f478ee7e36b"
+    },
+    {
+      "id": "plumpy",
+      "name": "Plumpy",
+      "package": "com.custom.overlay.systemui.wifiPlumpy",
+      "versionCode": 1,
+      "file": "PlumpyWiFiOverlay.apk",
+      "size": 17332,
+      "sha256": "b527ac0864e49bc988bd73fb25fc6118380d7df52f0d9f2b4a9c14bd90af078b"
+    },
+    {
+      "id": "round",
+      "name": "Round",
+      "package": "com.android.systemui.wifibar_f",
+      "versionCode": 1,
+      "file": "RoundWiFiOverlay.apk",
+      "size": 13033,
+      "sha256": "72732c32f58d636abc37ac314586278d7edd54633c68f1b7f5e833dac391f980"
+    },
+    {
+      "id": "sneaky",
+      "name": "Sneaky",
+      "package": "com.android.systemui.wifibar_b",
+      "versionCode": 1,
+      "file": "SneakyWiFiOverlay.apk",
+      "size": 13033,
+      "sha256": "8042cfe1b456eb331a9c77ef49cc0447c2b029ae9e5b808e5d2be350e5b80714"
+    },
+    {
+      "id": "stroke",
+      "name": "Stroke",
+      "package": "com.android.systemui.wifibar_a",
+      "versionCode": 1,
+      "file": "StrokeWiFiOverlay.apk",
+      "size": 13033,
+      "sha256": "867040a253bee01ec66f8e67dffb02215b539a35707801431787dae8f2742891"
+    },
+    {
+      "id": "wavy",
+      "name": "Wavy",
+      "package": "com.android.systemui.wifibar_e",
+      "versionCode": 1,
+      "file": "WavyWiFiOverlay.apk",
+      "size": 13033,
+      "sha256": "0eda43dd61195c5c98050eb917e77169a19fa681a9ed1acd6208e5fefda355b1"
+    },
+    {
+      "id": "weed",
+      "name": "Weed",
+      "package": "com.android.systemui.wifibar_i",
+      "versionCode": 1,
+      "file": "WeedWiFiOverlay.apk",
+      "size": 25321,
+      "sha256": "f6c8bbce2aeba7bdd3afa0d14e711d46efc2c661c8500e94d3be9d61f6c6f675"
+    },
+    {
+      "id": "xperia",
+      "name": "Xperia",
+      "package": "com.android.systemui.wifibar_c",
+      "versionCode": 1,
+      "file": "XperiaWiFiOverlay.apk",
+      "size": 17129,
+      "sha256": "a438094c4ce8fd828be2848612f9fd402ae913c152cec2b66305217d69b63b20"
+    },
+    {
+      "id": "zigzag",
+      "name": "ZigZag",
+      "package": "com.android.systemui.wifibar_d",
+      "versionCode": 1,
+      "file": "ZigZagWiFiOverlay.apk",
+      "size": 13033,
+      "sha256": "a89deaa401a2051c70bdefaa1984c7b6e937efdd6c13c2577c40fe5a3b535461"
+    }
+  ]
+}
