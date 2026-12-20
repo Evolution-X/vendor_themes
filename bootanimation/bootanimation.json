@@ -34,6 +34,14 @@
       "preview": "google.png"
     },
     {
+      "id": "neon",
+      "name": "Neon",
+      "file": "bootanimation_neon.zip",
+      "size": 10845658,
+      "sha256": "75ee8ff09fcdd4b5a183f257f8e5bfa31e00be46f57f9705a47578cb8a498a02",
+      "preview": "neon.png"
+    },
+    {
       "id": "pac",
       "name": "PAC-ROM",
       "file": "bootanimation_pac.zip",
