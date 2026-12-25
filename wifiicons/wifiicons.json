@@ -2,6 +2,33 @@
   "version": 1,
   "wifiicons": [
     {
+      "id": "acherus",
+      "name": "Acherus",
+      "package": "com.android.systemui.wifibar_l",
+      "versionCode": 1,
+      "file": "AcherusWiFiOverlay.apk",
+      "size": 13041,
+      "sha256": "026509e29edbc8908e42871ab23df4452b13eb88f44e8a5125875f74d77f9e92"
+    },
+    {
+      "id": "acherusg",
+      "name": "Acherus G",
+      "package": "com.android.systemui.AcherusSubsWifiG",
+      "versionCode": 1,
+      "file": "AcherusGWiFiOverlay.apk",
+      "size": 13138,
+      "sha256": "fbf4e8d07ba5da7108e12255c8102fce6ec8937b2e1a6cfa0ed007fc741a5635"
+    },
+    {
+      "id": "acherust",
+      "name": "Acherus T",
+      "package": "com.android.systemui.AcherusSubsWifiT",
+      "versionCode": 1,
+      "file": "AcherusTWiFiOverlay.apk",
+      "size": 17234,
+      "sha256": "f92d81521f00d5b0e0982d21a1bf6c74e1c8c144335a958caa212c5823b90d02"
+    },
+    {
       "id": "aurora",
       "name": "Aurora",
       "package": "com.custom.overlay.systemui.wifiAurora",
@@ -56,6 +83,15 @@
       "sha256": "cd81f050ec590cb2bdac5b6229bd7d8a91d9a5e455d565ba93c4f070c64a48a6"
     },
     {
+      "id": "hollow",
+      "name": "Hollow",
+      "package": "com.android.systemui.wifiHollow",
+      "versionCode": 1,
+      "file": "HollowWiFiOverlay.apk",
+      "size": 17328,
+      "sha256": "6d129a930ff6ef9e1fd3c07e59f107d21b510d0a7e1fbdab4c1b0a07021df93c"
+    },
+    {
       "id": "inside",
       "name": "Inside",
       "package": "com.android.systemui.wifibar_g",
@@ -65,6 +101,15 @@
       "sha256": "e068b9ed9235f195e1c407bef71d7b314b2e994387c1fb2363e8c6d9ec9babc7"
     },
     {
+      "id": "liv",
+      "name": "Liv",
+      "package": "com.android.systemui.LivWifi",
+      "versionCode": 1,
+      "file": "LivWiFiOverlay.apk",
+      "size": 13138,
+      "sha256": "6407f4a755c2d748ac29bb3a854433f251f1f6118ced55ede1fa0d157b0861e1"
+    },
+    {
       "id": "nothingdot",
       "name": "NothingDot",
       "package": "com.android.systemui.wifiNothingDot",
@@ -72,6 +117,15 @@
       "file": "NothingDotWiFiOverlay.apk",
       "size": 13033,
       "sha256": "0b23a7c7c02053e04e5b4f5188b79cecf6803658300a2ca97dae6f478ee7e36b"
+    },
+    {
+      "id": "pavlova",
+      "name": "Pavlova UI",
+      "package": "com.android.systemui.wifibar_m",
+      "versionCode": 1,
+      "file": "PavlovaWiFiOverlay.apk",
+      "size": 13041,
+      "sha256": "56dbd147a3d6039c3ce68eb2c32368f1a58a663a04a9c55cac5b2644367cc002"
     },
     {
       "id": "plumpy",

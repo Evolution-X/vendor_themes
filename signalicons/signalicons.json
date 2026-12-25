@@ -2,6 +2,33 @@
   "version": 1,
   "signalicons": [
     {
+      "id": "acherus",
+      "name": "Acherus",
+      "package": "com.android.systemui.signalbar_l",
+      "versionCode": 1,
+      "file": "AcherusSignalOverlay.apk",
+      "size": 17721,
+      "sha256": "c3fa07d62fb277bb4e653cd5449b772807bfadeb861088160b97c6d804de7d61"
+    },
+    {
+      "id": "acherusg",
+      "name": "Acherus G",
+      "package": "com.android.systemui.AcherusSubsSignalG",
+      "versionCode": 1,
+      "file": "AcherusGSignalOverlay.apk",
+      "size": 17721,
+      "sha256": "8b01a23fde3820909606561681926838d079f8363dd16b3d27bcb86d2a6b999d"
+    },
+    {
+      "id": "acherust",
+      "name": "Acherus T",
+      "package": "com.android.systemui.AcherusSubsSignalT",
+      "versionCode": 1,
+      "file": "AcherusTSignalOverlay.apk",
+      "size": 17721,
+      "sha256": "07b5e8d482e816dcaadb0f8b660bd2dabfd0904b746d33dd70e62c69b94936e1"
+    },
+    {
       "id": "aquarium",
       "name": "Aquarium",
       "package": "com.android.systemui.signalbar_aa",
@@ -128,6 +155,15 @@
       "sha256": "041619e976766708852dfbfebf46a48c1108aa295b3581443176f186045ca89e"
     },
     {
+      "id": "hollow",
+      "name": "Hollow",
+      "package": "com.android.systemui.signalHollow",
+      "versionCode": 1,
+      "file": "HollowSignalOverlay.apk",
+      "size": 17709,
+      "sha256": "79993b070bc4ce6c46a72d7f32e755ff623e63e15a20778ac50e04013d8be6f2"
+    },
+    {
       "id": "huawei",
       "name": "Huawei",
       "package": "com.android.systemui.signalbar_ah",
@@ -155,6 +191,15 @@
       "sha256": "bde677dc7545765cf124fe29e11e22eef17e1e4347e528a7ac3cab345185d5cf"
     },
     {
+      "id": "liv",
+      "name": "Liv",
+      "package": "com.android.systemui.LivSignal",
+      "versionCode": 1,
+      "file": "LivSignalOverlay.apk",
+      "size": 21817,
+      "sha256": "a6ef6aa0a210f177a0834e3587e03b3e87f112db7a63752e54b3612e3cc0f85a"
+    },
+    {
       "id": "mini",
       "name": "Mini",
       "package": "com.android.systemui.signalbar_as",
@@ -180,6 +225,15 @@
       "file": "OdinSignalOverlay.apk",
       "size": 17713,
       "sha256": "44cb0e01d9d841b848bacf55f1ee9f645e2983508b7345e8c630f942fb63dd91"
+    },
+    {
+      "id": "pavlova",
+      "name": "Pavlova UI",
+      "package": "com.android.systemui.signalbar_m",
+      "versionCode": 1,
+      "file": "PavlovaSignalOverlay.apk",
+      "size": 17721,
+      "sha256": "ad3f352e9fc983db86655e677cd5fef19b0886babf67d801fffd600d9b970e8d"
     },
     {
       "id": "pills",
