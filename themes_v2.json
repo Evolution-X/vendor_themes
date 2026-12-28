@@ -4,7 +4,7 @@
   "repository": {
     "name": "Evolution X Official Theme Repository",
     "description": "Official theme repository for Evolution X",
-    "maintainer": "joeyhuab",
+    "maintainer": "Evolution X",
     "baseUrl": "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb"
   },
   "components": [
